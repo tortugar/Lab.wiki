@@ -6,7 +6,7 @@ EMG.mat: mat file with variable 'EEG'; numpy array with dimension (n,)
 
 info.txt: text file to save configuration parameters with syntax
 
-# Comment
+\# Comment
 PARAM1:\s+"value"
 PARAM2:\s+"value"
 etc.
